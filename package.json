@@ -1,0 +1,9 @@
+  {
+    "name": "vcs-test",
+    "version": "1.0.0",
+    "private": false,
+    "dependencies": {
+      "express": "4.18.3",
+      "axios": "1.6.8"
+    }
+  }
